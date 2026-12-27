@@ -1,0 +1,23 @@
+# Kunci kriptografi: jangan pernah di-commit
+*.pem
+*.key
+keys/
+1234/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Data runtime
+assets/history.json
+*_stego.png
+
+# Bahan kerja internal dan naskah yang belum terbit
+research_notes/
+reports/Naskah Publikasi*
+reports/naskah_publikasi_figures/
+
+.DS_Store
